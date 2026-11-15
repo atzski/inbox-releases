@@ -1,61 +1,46 @@
 <div align="center">
-  <img src="images/logo.svg" width="110" alt="iBox logo">
-  <h1>Your games deserve a home.</h1>
-  <p><strong>One beautiful library for your PC and console games.</strong></p>
-  <p>Rediscover your collection, flip through real game boxes, and find your next adventure.</p>
-  <p><a href="https://github.com/atzski/inbox-releases/releases/latest"><strong>⬇ Download iBox for Windows</strong></a> &nbsp; · &nbsp; <a href="#getting-started">Getting started</a> &nbsp; · &nbsp; <a href="#features">Explore features</a></p>
-  <p>Free &nbsp; · &nbsp; Windows 10 & 11 &nbsp; · &nbsp; 64-bit</p>
-  <img src="images/etagere.png" alt="Browse your games on the iBox 3D shelf" width="900">
+  <img src="images/ibox-wordmark.png" width="420" alt="iBox">
+  <p><strong>Your games, together.</strong></p>
+  <p>A personal game library for Windows, built for exploring and playing.</p>
+  <p><a href="https://github.com/atzski/inbox-releases/releases/latest"><strong>Download the latest release</strong></a> · Windows 10 and 11 · 64-bit</p>
 </div>
 
-## Your collection, all together
+## About iBox
 
-From a childhood favourite to the PC game you played last night, iBox brings your games into one place. Browse a colourful library, pick up a 3D game case and turn it around to see the back—then jump straight into playing.
+iBox brings your PC games and console collection together in one place. Browse a 3D shelf, turn game cases around to see their artwork, and launch your next adventure from a single library.
+
+<img src="images/etagere.png" alt="The iBox 3D game shelf" width="900">
 
 ## Features
 
-🎮 **PC and console games, side by side**  
-Bring together games from PC stores and your own console game folders in one library.
+- **One library:** bring together PC games and your own console game folders.
+- **3D game cases:** browse your shelf and explore cover artwork and game details.
+- **Personal collections:** choose artwork and colours, arrange your games and make each collection your own.
+- **Controller support:** navigate with a controller, keyboard or mouse.
+- **iNetbox:** optionally add friends, share your status and send game invitations.
+- **Your activity:** revisit recently played games and track playtime.
 
-📦 **A shelf you can explore**  
-Browse 3D cases inspired by each console, complete with cover art. Rotate a box to admire the details or open a game's page to learn more.
+## Download and setup
 
-✨ **Make it yours**  
-Create collections for your favourites, your backlog or a series you love. Pick colours, artwork and logos, hide the collection name, and arrange games in your preferred order.
+1. Download the installer from the [latest release](https://github.com/atzski/inbox-releases/releases/latest).
+2. Install iBox and follow the setup guide to add your game folders and configure your sources and emulators.
+3. Open your library and choose a game.
 
-🕹️ **Comfortable from the couch**  
-Navigate with a controller, keyboard or mouse. iBox is designed to feel at home on a big screen.
+Existing users can check for updates under **Settings → System → Updates**.
 
-👥 **Play together with iNetbox**  
-Add friends, see what they're playing when they choose to share it, and send invitations. An iNetbox account is optional.
+## Games and privacy
 
-📊 **Keep track of your adventures**  
-Find your recent games, see your playtime and explore your collection at your own pace.
+iBox does not include games, BIOS files or emulators. Use your own legally obtained games and the software needed to run them. iBox is independent and is not affiliated with the owners of the platforms or brands it supports.
 
-<table>
-  <tr>
-    <td><img src="images/dos.png" alt="The back of a game case in iBox"><br><strong>Take a closer look</strong><br>Turn a case around to see its cover.</td>
-    <td><img src="images/fiche.png" alt="A game details page in iBox"><br><strong>Every game has a story</strong><br>Explore its artwork and details.</td>
-  </tr>
-</table>
+Your library, collections, settings and local profile are stored on your PC; your game files stay in their original folders. Online artwork services and the optional iNetbox account require an internet connection.
 
-## Getting started
+## Screenshots
 
-1. **[Download the latest release](https://github.com/atzski/inbox-releases/releases/latest)** and run the Windows installer.
-2. **Follow the setup guide** to add your game folders and configure your emulators and PC sources.
-3. **Explore your library** and choose what to play.
+<table><tr>
+<td><img src="images/dos.png" alt="Back of a game case"><br>Explore the back of a case</td>
+<td><img src="images/fiche.png" alt="Game details page"><br>Discover game details</td>
+</tr></table>
 
-Already using iBox? You can check for updates from **Settings → System → Updates**.
+## Support
 
-## Your games stay yours
-
-Your library, collections, settings and local profile are stored on your PC. iBox leaves your game files where they are. Online services such as artwork providers and the optional iNetbox account require an internet connection.
-
-**iBox does not include games, BIOS files or emulators.** Bring your own legally acquired games and the software needed to run them. iBox is not affiliated with the owners of the platforms or brands mentioned here.
-
----
-
-<div align="center">
-  <strong>Ready to see your collection in a new light?</strong><br><br>
-  <a href="https://github.com/atzski/inbox-releases/releases/latest">Download iBox for Windows →</a>
-</div>
+Found a problem? [Open an issue](https://github.com/atzski/inbox-releases/issues) and describe what happened, the version of iBox you use and the steps to reproduce it. Please check screenshots and logs for private information before sharing them.
