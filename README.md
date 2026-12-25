@@ -1,7 +1,7 @@
 # Kame downloads
 
-Kame was called iBox. Everything about it is at **[github.com/atzski/ibox](https://github.com/atzski/ibox)**.
+Kame was called iBox. Everything about it is at **[github.com/atzski/Kame](https://github.com/atzski/Kame)**.
 
-[Download the latest release](https://github.com/atzski/ibox/releases/latest). Until the new version is out, it still has the old name.
+The alpha is coming this week. Join our [Discord](https://discord.gg/xg6uQbYGZK) to know when it is out.
 
 This repository hosts update files. Their addresses stay the same.
