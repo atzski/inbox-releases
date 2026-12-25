@@ -1,7 +1,7 @@
-# iBox downloads
+# Kame downloads
 
-The official iBox page, features, screenshots and support are at **[github.com/atzski/ibox](https://github.com/atzski/ibox)**.
+Kame was called iBox. Everything about it is at **[github.com/atzski/ibox](https://github.com/atzski/ibox)**.
 
-[Download the latest iBox release for Windows](https://github.com/atzski/inbox-releases/releases/latest)
+[Download the latest release](https://github.com/atzski/ibox/releases/latest). Until the new version is out, it still has the old name.
 
-This repository hosts the installers and update files used by iBox. The update addresses remain unchanged.
+This repository hosts update files. Their addresses stay the same.
